@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 08",
+  "chapterTitle": "다변수 함수",
+  "sections": [
+    {
+      "title": "편미분과 선형근사",
+      "explanation": "다변수 함수의 미분가능성을 국소 선형화 관점으로 봅니다.",
+      "concepts": [
+        {
+          "title": "편미분",
+          "text": "$f(x,y)$의 $x$에 대한 편미분은 $\\frac{\\partial f}{\\partial x}(a,b)=\\lim_{h\\to0}\\frac{f(a+h,b)-f(a,b)}{h}$이다."
+        },
+        {
+          "title": "전미분",
+          "text": "$f$가 $(a,b)$에서 미분가능이면 $f(a+h,b+k)=f(a,b)+Ah+Bk+o(\\sqrt{h^2+k^2})$ 형태의 선형근사가 존재한다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$f(x,y)=x^2y+e^{xy}$에서 $\\frac{\\partial f}{\\partial x},\\frac{\\partial f}{\\partial y}$를 구하라."
+        },
+        {
+          "title": "예제 2",
+          "text": "$f(x,y)=\\sqrt{x^2+y^2}$가 $(0,0)$에서 미분가능한지 판정하라."
+        }
+      ]
+    }
+  ]
+}

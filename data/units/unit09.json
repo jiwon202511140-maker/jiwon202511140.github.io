@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 09",
+  "chapterTitle": "벡터해석 입문",
+  "sections": [
+    {
+      "title": "야코비안과 연쇄법칙",
+      "explanation": "벡터값 함수의 도함수 구조와 합성함수 미분을 다룹니다.",
+      "concepts": [
+        {
+          "title": "야코비 행렬",
+          "text": "$F: \\mathbb{R}^n\\to\\mathbb{R}^m$의 도함수는 $DF(a)=\\left(\\frac{\\partial F_i}{\\partial x_j}(a)\\right)$로 표현된다."
+        },
+        {
+          "title": "연쇄법칙",
+          "text": "$H=G\\circ F$이면 $DH(a)=DG(F(a))\\,DF(a)$가 성립한다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$F(x,y)=(x^2-y,xy)$의 야코비 행렬을 구하라."
+        },
+        {
+          "title": "예제 2",
+          "text": "$F(t)=(t,t^2), G(x,y)=x+y$일 때 $(G\\circ F)'(t)$를 연쇄법칙으로 구하라."
+        }
+      ]
+    }
+  ]
+}

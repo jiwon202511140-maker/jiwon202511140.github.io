@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 10",
+  "chapterTitle": "적분론/함수열 종합",
+  "sections": [
+    {
+      "title": "극한과 적분의 교환",
+      "explanation": "균등수렴 조건에서 극한과 적분 교환 원리를 정리합니다.",
+      "concepts": [
+        {
+          "title": "적분과 극한 교환",
+          "text": "$f_n\\to f$가 $[a,b]$에서 균등수렴이고 각 $f_n$이 적분가능하면 $\\lim_{n\\to\\infty}\\int_a^b f_n = \\int_a^b f$가 성립한다."
+        },
+        {
+          "title": "급수의 항별적분",
+          "text": "함수급수 $\\sum u_n$이 균등수렴하고 각 항이 적분가능하면 $\\int\\sum u_n = \\sum\\int u_n$이 가능하다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$f_n(x)=\\frac{x}{n}$에서 $\\lim_{n\\to\\infty}\\int_0^1 f_n(x)dx$와 $\\int_0^1\\lim_{n\\to\\infty}f_n(x)dx$를 비교하라."
+        },
+        {
+          "title": "예제 2",
+          "text": "급수 $\\sum_{n=1}^{\\infty}\\frac{x^n}{n}$의 수렴구간 내에서 항별적분 가능성을 설명하라."
+        }
+      ]
+    }
+  ]
+}

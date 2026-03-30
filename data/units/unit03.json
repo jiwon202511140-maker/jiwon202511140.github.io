@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 03",
+  "chapterTitle": "수열과 급수",
+  "sections": [
+    {
+      "title": "수렴과 코시 조건",
+      "explanation": "수열의 수렴성, 코시 조건, 급수의 부분합을 연결합니다.",
+      "concepts": [
+        {
+          "title": "수렴의 $\\epsilon$-정의",
+          "text": "수열 $(a_n)$이 $L$로 수렴한다는 것은 $\\forall \\epsilon>0, \\exists N \\in \\mathbb{N}$ s.t. $n\\ge N \\Rightarrow |a_n-L|<\\epsilon$이다."
+        },
+        {
+          "title": "코시 수열",
+          "text": "$(a_n)$이 코시라는 것은 $\\forall \\epsilon>0, \\exists N$ s.t. $m,n\\ge N \\Rightarrow |a_n-a_m|<\\epsilon$이다. $\\mathbb{R}$에서 코시 수열은 수렴한다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$a_n=\\frac{n}{n+1}$이 $1$로 수렴함을 $\\epsilon$-정의로 증명하라."
+        },
+        {
+          "title": "예제 2",
+          "text": "급수 $\\sum_{n=1}^{\\infty} \\frac{1}{n^2}$의 부분합 수열이 코시임을 보여 급수의 수렴을 설명하라."
+        }
+      ]
+    }
+  ]
+}

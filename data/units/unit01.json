@@ -1,0 +1,36 @@
+﻿{
+  "chapterNumber": "Unit 01",
+  "chapterTitle": "실수계의 공리",
+  "sections": [
+    {
+      "title": "실수 완비성의 출발",
+      "explanation": "이 단원은 첨부 강의노트(해석학_강의노트_이슬비_20251014.pdf)를 바탕으로 실수의 완비성과 순서 구조를 정리합니다. 모든 수식은 $...$ 형식으로 작성했습니다.",
+      "attachments": [
+        {
+          "label": "해석학_강의노트_이슬비_20251014.pdf",
+          "href": "해석학_강의노트_이슬비_20251014.pdf"
+        }
+      ],
+      "concepts": [
+        {
+          "title": "아르키메데스 원리",
+          "text": "$x > 0$와 임의의 $y \\in \\mathbb{R}$에 대해 어떤 자연수 $n \\in \\mathbb{N}$가 존재하여 $nx > y$를 만족한다."
+        },
+        {
+          "title": "상한 공리",
+          "text": "공집합이 아니고 위로 유계인 집합 $S \\subset \\mathbb{R}$는 최소상계 $\\sup S$를 가진다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1: 아르키메데스 원리",
+          "text": "$x>0$일 때, $\\exists n\\in\\mathbb{N}$ such that $n>x^{-1}$임을 보이고, 따라서 $\\frac{1}{n}<x$인 자연수 $n$의 존재를 보여라."
+        },
+        {
+          "title": "예제 2: 상한 공리",
+          "text": "$A=\\{a\\in\\mathbb{R}: a^2<2\\}$에 대해 $A$가 위로 유계임을 보이고 $\\sup A=\\sqrt{2}$임을 증명하라."
+        }
+      ]
+    }
+  ]
+}
