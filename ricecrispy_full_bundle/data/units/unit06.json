@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 06",
+  "chapterTitle": "Riemann-Stieltjes 적분",
+  "sections": [
+    {
+      "title": "적분 가능성 기준",
+      "explanation": "분할, 상합/하합, 적분가능성의 핵심 기준을 정리합니다.",
+      "concepts": [
+        {
+          "title": "리만 적분가능성",
+          "text": "유계함수 $f:[a,b]\\to\\mathbb{R}$에 대해 상합의 하한과 하합의 상한이 일치하면 $f$는 리만 적분가능하다."
+        },
+        {
+          "title": "단조함수의 적분가능성",
+          "text": "$f$가 $[a,b]$에서 단조이면 $f$는 리만 적분가능하다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "함수 $f(x)=x$가 $[0,1]$에서 적분가능함을 분할을 사용해 보여라."
+        },
+        {
+          "title": "예제 2",
+          "text": "디리클레 함수 $f=\\chi_{\\mathbb{Q}}$가 $[0,1]$에서 리만 적분가능하지 않음을 설명하라."
+        }
+      ]
+    }
+  ]
+}

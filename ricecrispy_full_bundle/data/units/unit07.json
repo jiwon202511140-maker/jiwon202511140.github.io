@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 07",
+  "chapterTitle": "함수열",
+  "sections": [
+    {
+      "title": "점별수렴과 균등수렴",
+      "explanation": "함수열 수렴 개념의 차이를 예제로 비교합니다.",
+      "concepts": [
+        {
+          "title": "점별수렴",
+          "text": "$f_n\\to f$ 점별수렴은 각 $x$에 대해 $\\lim_{n\\to\\infty}f_n(x)=f(x)$를 의미한다."
+        },
+        {
+          "title": "균등수렴",
+          "text": "$f_n\\to f$ 균등수렴은 $\\forall \\epsilon>0, \\exists N$ s.t. $n\\ge N \\Rightarrow \\sup_{x\\in E}|f_n(x)-f(x)|<\\epsilon$을 뜻한다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$f_n(x)=x^n$ on $[0,1]$의 점별극한을 구하고 균등수렴 여부를 판정하라."
+        },
+        {
+          "title": "예제 2",
+          "text": "$f_n(x)=\\frac{x}{n}$ on $[0,1]$이 균등수렴함을 증명하라."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿{
+  "chapterNumber": "Unit 04",
+  "chapterTitle": "연속함수",
+  "sections": [
+    {
+      "title": "연속성과 콤팩트성",
+      "explanation": "연속함수의 기본 성질과 최대최소 정리, 중간값 정리를 다룹니다.",
+      "concepts": [
+        {
+          "title": "연속성",
+          "text": "함수 $f:A\\to\\mathbb{R}$가 $c\\in A$에서 연속이라는 것은 $x_n\\to c$이면 $f(x_n)\\to f(c)$와 동치이다."
+        },
+        {
+          "title": "최대최소 정리",
+          "text": "$K\\subset\\mathbb{R}$가 콤팩트이고 $f:K\\to\\mathbb{R}$가 연속이면 $f$는 $K$에서 최댓값과 최솟값을 갖는다."
+        }
+      ],
+      "examples": [
+        {
+          "title": "예제 1",
+          "text": "$f(x)=x^3-3x$가 구간 $[-2,2]$에서 최대/최소를 갖는 점을 찾아라."
+        },
+        {
+          "title": "예제 2",
+          "text": "$f(0)=-1, f(1)=2$인 연속함수 $f$에 대해 어떤 $c\\in(0,1)$가 존재하여 $f(c)=0$임을 보여라."
+        }
+      ]
+    }
+  ]
+}

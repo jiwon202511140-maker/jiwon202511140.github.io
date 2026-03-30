@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter | Principles of Mathematical Analysis</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#fdfaf6',
+                        ink: '#2f3437',
+                        sand: '#ece3d6',
+                        clay: '#bea88f',
+                        forest: '#3d5a55'
+                    },
+                    boxShadow: {
+                        paper: '0 14px 32px rgba(100, 80, 50, 0.12)'
+                    }
+                }
+            }
+        };
+    </script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        .title-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+<body class="bg-[#fdfaf6] text-ink">
+    <nav class="sticky top-0 z-20 border-b border-sand/80 bg-ivory/95 backdrop-blur">
+        <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
+            <a href="ricecrispy.html" class="title-font text-2xl font-semibold tracking-wide text-ink sm:text-3xl">Principles of Mathematical Analysis</a>
+            <a href="ricecrispy.html" class="inline-flex items-center gap-2 rounded-full border border-sand px-3 py-1 text-xs text-forest hover:border-clay">
+                <i class="fa-solid fa-arrow-left"></i>
+                단원 목록
+            </a>
+        </div>
+    </nav>
+
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-5 py-8 sm:px-8 lg:grid-cols-[280px_1fr]">
+        <aside class="h-fit rounded-2xl border border-sand bg-white/80 p-5 shadow-paper lg:sticky lg:top-24">
+            <h2 class="mb-4 title-font text-2xl font-semibold">목차</h2>
+            <p class="mb-3 text-sm text-ink/70" id="chapterMeta"></p>
+            <ul class="space-y-2 text-sm" id="tocList"></ul>
+        </aside>
+
+        <main class="space-y-6" id="contentArea"></main>
+    </div>
+
+    <script src="assets/js/all-units.js"></script>
+    <script src="assets/js/chapter.js"></script>
+</body>
+</html>

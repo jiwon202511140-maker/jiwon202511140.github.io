@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principles of Mathematical Analysis</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#fdfaf6',
+                        ink: '#2f3437',
+                        sand: '#ece3d6',
+                        clay: '#bea88f',
+                        forest: '#3d5a55'
+                    },
+                    boxShadow: {
+                        paper: '0 14px 32px rgba(100, 80, 50, 0.12)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        .title-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .bg-grid::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(190, 168, 143, 0.28) 0%, transparent 24%),
+                radial-gradient(circle at 85% 25%, rgba(61, 90, 85, 0.15) 0%, transparent 28%),
+                linear-gradient(rgba(47, 52, 55, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(47, 52, 55, 0.02) 1px, transparent 1px);
+            background-size: auto, auto, 30px 30px, 30px 30px;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(10px);
+            animation: revealCard .55s ease forwards;
+        }
+
+        @keyframes revealCard {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="relative min-h-screen bg-[#fdfaf6] text-ink antialiased">
+    <div class="bg-grid absolute inset-0"></div>
+
+    <nav class="sticky top-0 z-20 border-b border-sand/80 bg-ivory/95 backdrop-blur">
+        <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
+            <h1 class="title-font text-2xl font-semibold tracking-wide text-ink sm:text-3xl">Principles of Mathematical
+                Analysis</h1>
+            <span class="hidden rounded-full border border-sand px-3 py-1 text-xs text-forest sm:inline-flex">Rudin
+                Companion</span>
+        </div>
+    </nav>
+
+    <main class="relative z-10 mx-auto max-w-7xl px-5 pb-14 pt-10 sm:px-8">
+        <section class="mb-8 rounded-2xl border border-sand bg-white/70 p-6 shadow-paper">
+            <p class="text-sm leading-7 text-ink/80 sm:text-base">
+                해석학 핵심 단원을 정리한 학술형 아카이브입니다. 각 카드는 별도 단원 페이지로 이동하며,
+                정의, 정리, 문제 풀이를 MathJax 수식으로 제공합니다. 연습문제의 '풀기' 버튼을 누르면, 프롬프트에 문제가 복사되고, AI 풀이가 생성되어 단계별 설명과 함께 표시됩니다.
+            </p>
+        </section>
+
+        <section aria-label="단원 카드" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+            id="chapterGrid"></section>
+    </main>
+
+    <script>
+        const chapters = [
+            { id: '01', title: '실수계', subtitle: 'Ordered Field & Completeness', icon: 'fa-solid fa-1' },
+            { id: '02', title: '기본 위상', subtitle: 'Sets, Limits, Functions', icon: 'fa-solid fa-2' },
+            { id: '03', title: '수열과 급수', subtitle: 'Convergence & Cauchy', icon: 'fa-solid fa-3' },
+            { id: '04', title: '연속함수', subtitle: 'Continuity & Compactness', icon: 'fa-solid fa-4' },
+            { id: '05', title: '미분', subtitle: 'Differentiation Theory', icon: 'fa-solid fa-5' },
+            { id: '06', title: 'Riemann-Stieltjes', subtitle: 'Integrability Criteria', icon: 'fa-solid fa-6' },
+            { id: '07', title: '함수열', subtitle: 'Uniform Convergence', icon: 'fa-solid fa-7' },
+            { id: '08', title: '다변수 함수', subtitle: 'Multivariable Analysis', icon: 'fa-solid fa-8' },
+            { id: '09', title: '벡터해석 입문', subtitle: 'Derivatives in $\\mathbb{R}^n$', icon: 'fa-solid fa-9' },
+            { id: '10', title: '적분론/함수열', subtitle: 'Integration & Function Sequences', icon: 'fa-solid fa-10' }
+        ];
+
+        const grid = document.getElementById('chapterGrid');
+
+        chapters.forEach((chapter, index) => {
+            const card = document.createElement('a');
+            card.href = `chapter.html?unit=${chapter.id}`;
+            card.className = 'reveal group block rounded-2xl border border-sand bg-white/90 p-5 shadow-paper transition hover:-translate-y-1 hover:border-clay hover:bg-white focus:outline-none focus:ring-2 focus:ring-clay';
+            card.style.animationDelay = `${index * 70}ms`;
+
+            card.innerHTML = `
+                <div class="mb-4 flex items-center justify-between">
+                    <span class="title-font text-3xl font-semibold text-forest">${chapter.id}</span>
+                    <i class="${chapter.icon} text-clay" aria-hidden="true"></i>
+                </div>
+                <h2 class="title-font text-2xl font-semibold leading-tight text-ink">${chapter.title}</h2>
+                <p class="mt-2 text-sm text-ink/70">${chapter.subtitle}</p>
+                <p class="mt-5 inline-flex items-center gap-2 text-sm font-medium text-forest">
+                    단원 열기
+                    <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i>
+                </p>
+            `;
+            grid.appendChild(card);
+        });
+    </script>
+</body>
+
+</html>
